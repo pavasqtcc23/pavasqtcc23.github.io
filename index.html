@@ -1,227 +1,218 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Paul Vasquez Tecco - Composer</title>
-
-  <link rel="stylesheet" href="styles.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Playwright+Magyarország&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Playwrite+HU:wght@400;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Paul Vasquez Tecco — Composer">
+    <title>Paul Vasquez Tecco — Composer</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="option4">
 
-  <!-- Contenedor que aplica zoom -->
-  <div class="zoom">
+<body>
 
-    <header class="site-header">
-      <div class="container header-inner">
-        <div class="brand">
-          <h1 class="name">Paul Vasquez Tecco</h1>
-          <h2 class="role">Composer</h2> 
-      
+    <!-- Recupera el modo claro/oscuro elegido antes de mostrar la página -->
+    <script>
+        try { if (localStorage.getItem("theme") === "light") document.body.classList.add("light"); } catch (e) {}
+    </script>
 
-        </div>
+    <div class="page">
 
-        <nav class="nav">
-          <a href="#compositions">Works</a>
-          <a href="#works">Compositions</a> 
-          <a href="#bio">About me</a>
-          <a href="#contact">Contact</a>
-        </nav>
+        <!-- ================= ENCABEZADO ================= -->
 
-        <button class="menu-toggle" aria-expanded="false" aria-label="Open menu">☰</button>
-      </div>
-    </header>
+        <header class="site-header" id="home">
 
-    <main>
-      <!-- Compositions: videos / audio links -->
-      <section id="compositions" class="section compositions">
-        <div class="container">
-          <h2 class="section-title">Works</h2>
-          <ul class="works-list">
-            <li>
-              <strong>Derecho a la indentidad</strong>
-              <div class="video-wrapper">
-                <iframe src="https://drive.google.com/file/d/196_L0gpHhKhItIR2scttCAPUbX9QDudK/preview" allowfullscreen></iframe>
-              </div>
-            </li>
-            <!-- Resto de videos y works igual que antes -->
+            <div class="header-top">
+                <div>
+                    <h1 class="name">Paul Vasquez Tecco</h1>
+                    <p class="role" data-i18n="role">composer</p>
+                </div>
 
-            <li class="work-item">
-            <div class="meta">
-              <h3 class="work-title">Sleep Cat</h3>
-              <p class="work-sub"></p>
-              <div class="links">
-                <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay"
-               src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1738900818&color=%232d2d2d&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
-               <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;">
-                <a href="https://soundcloud.com/paulvasq" title="Paul Vasquez Tecco" target="_blank" style="color: #cccccc; text-decoration: none;">Paul Vasquez Tecco</a> · <a href="https://soundcloud.com/paulvasq/sleep-cat" title="Sleep Cat" target="_blank" style="color: #cccccc; text-decoration: none;">Sleep Cat</a></div>
+                <div class="controls">
+                    <div class="lang" role="group" aria-label="Language">
+                        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+                        <span>/</span>
+                        <button type="button" data-lang="es" aria-pressed="false">ES</button>
+                    </div>
+                    <button type="button" class="theme-toggle" aria-label="Light / dark mode" title="Light / dark"></button>
+                </div>
             </div>
-          </li>
+
+            <nav class="navigation" aria-label="Main navigation">
+                <a href="#compositions" data-i18n="nav-compositions">compositions</a>
+                <a href="#about" data-i18n="nav-about">about</a>
+                <a href="#contact" data-i18n="nav-contact">contact</a>
+            </nav>
+        </header>
 
 
-          
+        <!-- ================= FOTO ================= -->
 
-          <li class="work-item">
-            <div class="meta">
-              <h3 class="work-title">Road</h3>
-              <p class="work-sub"></p>
-              <div class="links">
-        
-                <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1738900428&color=%232d2d2d&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
-                <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/paulvasq" title="Paul Vasquez Tecco" target="_blank" style="color: #cccccc; text-decoration: none;">Paul Vasquez Tecco</a> · <a href="https://soundcloud.com/paulvasq/road" title="Road" target="_blank" style="color: #cccccc; text-decoration: none;">Road</a></div>
-              </div>
-            </div>
-          </li>
-
-           
+        <figure class="photo">
+            <img src="images/trees.jpg" alt="">
+        </figure>
 
 
+        <main>
+
+            <!-- ================= WORKS (oculto por ahora) =================
+                 Se vuelve a activar cuando estén los enlaces de SoundCloud.
+            ================================================================== -->
 
 
+            <!-- ================= COMPOSICIONES =================
+                 Cada obra se abre al hacer clic y muestra su ficha.
+            ===================================================== -->
+
+            <section class="section" id="compositions">
+                <h2 data-i18n="h-compositions">Compositions</h2>
+
+                <details class="work">
+                    <summary>
+                        <span class="work-year">2025</span>
+                        <span class="work-title">Pájaros – Verano, Otoño, Invierno</span>
+                        <span class="work-duration">9′</span>
+                    </summary>
+                    <div class="work-panel">
+                        <dl>
+                            <dt data-i18n="l-instr">Instrumentation</dt>
+                            <dd>Fl. · Ob. · Cl. (B♭) · Hn. (F) · Fg.</dd>
+                            <dt data-i18n="l-dur">Duration</dt>
+                            <dd>9′</dd>
+                        </dl>
+                    </div>
+                </details>
+
+                <details class="work">
+                    <summary>
+                        <span class="work-year">2025</span>
+                        <span class="work-title">Fragmentos de Aire</span>
+                        <span class="work-duration">7′</span>
+                    </summary>
+                    <div class="work-panel">
+                        <dl>
+                            <dt data-i18n="l-instr">Instrumentation</dt>
+                            <dd>2.0.1.0 – 0.0.0.0 – Timp. · 2 Perc. – <span data-i18n="strings">Strings</span></dd>
+                            <dt data-i18n="l-dur">Duration</dt>
+                            <dd>7′</dd>
+                        </dl>
+                    </div>
+                </details>
+
+                <details class="work">
+                    <summary>
+                        <span class="work-year">2025</span>
+                        <span class="work-title">Arena</span>
+                        <span class="work-duration">6′</span>
+                    </summary>
+                    <div class="work-panel">
+                        <dl>
+                            <dt data-i18n="l-instr">Instrumentation</dt>
+                            <dd>Vlc. 1 · Cb. 2 – Cl. 1</dd>
+                            <dt data-i18n="l-dur">Duration</dt>
+                            <dd>6′</dd>
+                        </dl>
+                    </div>
+                </details>
+
+                <details class="work">
+                    <summary>
+                        <span class="work-year">2024</span>
+                        <span class="work-title">Cristales 2</span>
+                        <span class="work-duration">10′</span>
+                    </summary>
+                    <div class="work-panel">
+                        <dl>
+                            <dt data-i18n="l-instr">Instrumentation</dt>
+                            <dd>Fl. · Ob. · Cl. · Fg. – Timp. · Xyl. – Pf. – <span data-i18n="strings">Strings</span></dd>
+                            <dt data-i18n="l-dur">Duration</dt>
+                            <dd>10′</dd>
+                        </dl>
+                    </div>
+                </details>
+
+                <details class="work">
+                    <summary>
+                        <span class="work-year">2020</span>
+                        <span class="work-title">Cristales 1</span>
+                        <span class="work-duration">12′30″</span>
+                    </summary>
+                    <div class="work-panel">
+                        <dl>
+                            <dt data-i18n="l-instr">Instrumentation</dt>
+                            <dd>Fl. · Ob. · Cl. · Fg. – Perc. – Pf.</dd>
+                            <dt data-i18n="l-dur">Duration</dt>
+                            <dd>12′30″</dd>
+                        </dl>
+                    </div>
+                </details>
+
+                <details class="work">
+                    <summary>
+                        <span class="work-year">2016</span>
+                        <span class="work-title">For Mon, For Dad</span>
+                        <span class="work-duration">4′</span>
+                    </summary>
+                    <div class="work-panel">
+                        <dl>
+                            <dt data-i18n="l-instr">Instrumentation</dt>
+                            <dd>Fl. · Ob. · Cl. · Fg. – 2.2.2.2 – Perc. – Pf. – <span data-i18n="strings">Strings</span></dd>
+                            <dt data-i18n="l-dur">Duration</dt>
+                            <dd>4′</dd>
+                        </dl>
+                    </div>
+                </details>
+
+                <p class="note" data-i18n="scores">Scores available on request.</p>
+            </section>
 
 
-          <li class="work-item">
-            <div class="meta">
-              <h3 class="work-title">Relato</h3>
-              <p class="work-sub"></p>
-              <div class="links">
+            <!-- ================= BIOGRAFÍA ================= -->
 
-                <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1738899549&color=%232d2d2d&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe>
-                <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;">
-                <a href="https://soundcloud.com/paulvasq" title="Paul Vasquez Tecco" target="_blank" style="color: #cccccc; text-decoration: none;">Paul Vasquez Tecco</a> · <a href="https://soundcloud.com/paulvasq/relato" title="Relato" target="_blank" style="color: #cccccc; text-decoration: none;">Relato</a></div>
-              </div>
-            </div>
-          </li>
+            <section class="section" id="about">
+                <h2 data-i18n="h-about">About</h2>
 
-
-
-          <li class="work-item">
-            <div class="meta">
-              <h3 class="work-title">Calm Sea</h3>
-              <p class="work-sub"></p>
-              <div class="links">
-         <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1738685925&color=%232d2d2d&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true">
-
-         </iframe>
-         <div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/paulvasq" title="Paul Vasquez Tecco" target="_blank" style="color: #cccccc; text-decoration: none;">Paul Vasquez Tecco</a> · <a href="https://soundcloud.com/paulvasq/calm-sea" title="Calm Sea" target="_blank" style="color: #cccccc; text-decoration: none;">Calm Sea</a></div>
-
-            </div>
-          </li>
+                <p data-i18n="bio-1">
+                    Paul Vasquez Tecco is a composer based in Argentina whose music
+                    moves between the concert hall and the studio — from chamber and
+                    orchestral writing to ambient, electronic and experimental work.
+                </p>
+                <p data-i18n="bio-2">
+                    Music has been at the center of his life since childhood. He taught
+                    himself the piano at a young age and later picked up the guitar,
+                    learning by ear, by curiosity and by writing his own pieces. That
+                    self-taught path led him toward concert music, which has remained
+                    his deepest passion.
+                </p>
+                <p data-i18n="bio-3">
+                    Today his work explores the meeting point between acoustic
+                    instruments, electronic sound and atmosphere. His catalogue includes
+                    pieces for wind quintet, chamber ensemble and orchestra.
+                </p>
+            </section>
 
 
+            <!-- ================= CONTACTO ================= -->
+
+            <section class="section" id="contact">
+                <h2 data-i18n="h-contact">Contact</h2>
+
+                <p class="muted" data-i18n="contact-line">For commissions, collaborations and score requests:</p>
+                <p><a href="mailto:paulvasqueztecco@gmail.com">paulvasqueztecco@gmail.com</a></p>
+                <p><a href="https://soundcloud.com/paulvasq" target="_blank" rel="noopener noreferrer">soundcloud.com/paulvasq</a></p>
+            </section>
+
+        </main>
 
 
-          <li class="work-item">
-            <div class="meta">
-              <h3 class="work-title">Island</h3>
-              <p class="work-sub"></p>
-              <div class="links">
+        <footer class="site-footer">
+            © 2026 Paul Vasquez Tecco
+        </footer>
 
-                <iframe width="100%" height="166" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A1738686069&color=%232d2d2d&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;">
-                <a href="https://soundcloud.com/paulvasq" title="Paul Vasquez Tecco" target="_blank" style="color: #cccccc; text-decoration: none;">Paul Vasquez Tecco</a> · <a href="https://soundcloud.com/paulvasq/island" title="Island" target="_blank" style="color: #cccccc; text-decoration: none;">Island</a></div>
-              </div>
-            </div>
-          </li>
-         
-         
-          <!-- placeholder item to show many works in one flow -->
-          <li class="work-item">
-            <div class="meta">
-              <h3 class="work-title">MORE ..</h3>
-             <!-- <p class="work-sub">Orchestra</p>-->
-              <div class="links">
-               <!-- <a class="btn-link" data-type="video" data-src="https://www.youtube.com/embed/VIDEO_ID">Watch</a>-->
-                <a class="btn-link" href="https://soundcloud.com/paulvasq" target="_blank" rel="noopener">SoundCloud</a>
-              </div>
-            </div>
-          </li>
-
-          </ul>
-        </div>
-      </section>
-
-      <section id="works" class="section works">
-        <div class="container narrow">
-          <h2 class="section-title">Compositions</h2>
-          <article class="work-text">
-        
-           <h3 >Pájaros – Verano, Otoño, Invierno (2025)</h3>
-            <p>Fl., Ob., Cl. (Bb), Hn. (F), Fg. Duration: 9'</p>
-          </article>
-          <article class="work-text">
-        
-           <h3 >Fragmentos de Aire (2025)</h3>
-            <p>2, 0, 1, 0 – 0, 0, 0, 0 – timp., 2 perc. –  – strings, Duration: 7' </p>
-          </article>
-<article class="work-text">
-           <h3>Arena (2025)</h3>
-            <p> Vlc. 1, Cb. 2 – Cl. 1, Duration: 6'
-           </p>
-          </article>
-<article class="work-text">
-           <h3>Cristales 2 (2024)</h3>
-            <p>Fl., Ob., Cl., Fg. – Timp., Xyl. – Pf. – 12, 10, 8, 6, 4, Duration: 10'</p>
-          </article>
-<article class="work-text">
-           <h3>Cristales 1 (2020)</h3>
-            <p>Fl., Ob., Cl., Fg. – Perc. – Pf. Duration: 12'30''
-            </p>
-          </article>
-<article class="work-text">
-           <h3>For Mon, For Dad (2016)</h3>
-            <p>Fl., Ob., Cl., Fg. – 2, 2, 2, 2 – Perc. – Pf. – 12, 10, 8, 6, 4, Duration: 4'</p>
-          </article>
-
-
-        </div>
-      </section>
-
-      <section id="bio" class="section contact">
-        <div class="container narrow">
-          <h2>About me</h2>
-          <p class="about-lead">
-           Soy compositor y músico, formado desde muy joven en el piano y actualmente dedicado también al estudio del clarinete. Compongo desde mis primeros años, explorando formas de transformar emociones, ideas y paisajes sonoros en música con identidad propia.
-Mi trabajo busca claridad, intención y carácter. Cruzo estilos y atmósferas: desde melodías íntimas y minimalistas hasta piezas dinámicas y envolventes.
- </p><p>
- Cada obra es un espacio narrativo donde cada nota cumple un propósito y cada silencio adquiere significado.
-Me adapto a las necesidades de cada proyecto —canciones, bandas sonoras, ambientaciones o propuestas experimentales— aportando dirección creativa, texturas sonoras y arreglos cuidadosamente trabajados. Mi objetivo es crear música auténtica que conecte y deje una impresión duradera.
-        </p>       
-          </p>       
-        </div>
-      </section>
-    </main>
-    
-    <section id="contact" class="section contact">
-  <div class="container narrow">
-    <h2 class="section-title">Contact</h2>
-    <p class="lead">paulvasqueztecco@gmail.com</p>
-
-    <div class="social-icons">
-      <a href="https://soundcloud.com/paulvasq" target="_blank" aria-label="SoundCloud"><i class="fab fa-soundcloud"></i></a>
-      <a href="https://www.instagram.com/paul_vasquez23/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
     </div>
 
-    <!-- Imagen centrada debajo -->
-    <div class="contact-image">
-      <img src="fondo.jpg" alt="Descripción de la imagen">
-    </div>
+    <script src="js/script.js"></script>
 
-  </div>
-</section>
-
-  </div> <!-- Fin contenedor zoom -->
-    <footer class="site-footer">
-      <div class="container">
-        <p>© <span id="year"></span> Paul Vasquez Tecco — All Rights Reserved</p>
-      </div>
-    </footer>
-
-  <script src="main.js"></script>
 </body>
+
 </html>
-
-
