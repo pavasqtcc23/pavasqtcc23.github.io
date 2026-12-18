@@ -18,11 +18,10 @@ const SPANISH = {
     "l-instr": "Instrumentación",
     "l-dur": "Duración",
     "strings": "Cuerdas",
-    "scores": "Partituras disponibles a pedido.",
     "bio-1": "Paul Vasquez Tecco es un compositor radicado en Argentina cuya música se mueve entre la sala de concierto y el estudio: desde la escritura de cámara y orquestal hasta lo ambient, electrónico y experimental.",
     "bio-2": "La música estuvo en el centro de su vida desde chico. Aprendió piano por su cuenta a temprana edad y más tarde la guitarra, aprendiendo de oído, por curiosidad y escribiendo sus propias piezas. Ese camino autodidacta lo llevó hacia la música de concierto, que sigue siendo su mayor pasión.",
     "bio-3": "Hoy su obra explora el encuentro entre instrumentos acústicos, sonido electrónico y atmósfera. Su catálogo incluye piezas para quinteto de vientos, ensamble de cámara y orquesta.",
-    "contact-line": "Para encargos, colaboraciones y pedidos de partituras:"
+
 };
 
 
